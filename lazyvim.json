@@ -1,11 +1,12 @@
 {
   "extras": [
-    "lang.python",
-    "lang.java",
-    "editor.fzf",
-    "ui.mini-animate",
-    "ui.mini-indentscope",
-    "ui.edgy"
+    "lazyvim.plugins.extras.editor.fzf",
+    "lazyvim.plugins.extras.lang.java",
+    "lazyvim.plugins.extras.lang.python",
+    "lazyvim.plugins.extras.ui.edgy",
+    "lazyvim.plugins.extras.ui.mini-animate",
+    "lazyvim.plugins.extras.ui.mini-indentscope",
+    "lazyvim.plugins.extras.ui.treesitter-context"
   ],
   "install_version": 8,
   "news": {
