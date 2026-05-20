@@ -1,6 +1,11 @@
 {
   "extras": [
-
+    "lang.python",
+    "lang.java",
+    "editor.fzf",
+    "ui.mini-animate",
+    "ui.mini-indentscope",
+    "ui.edgy"
   ],
   "install_version": 8,
   "news": {
